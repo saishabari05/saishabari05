@@ -5,10 +5,10 @@
 
 <h2>
 Hello, I'm Sai Shabari
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/>
 </h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=D48BB3&center=true&vCenter=true&width=500&lines=Software+Developer;Agentic+AI+Enthusiast;Data+Engineering;Hackathon+Winner;Always+Learning+%26+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=D48BB3&center=true&vCenter=true&width=500&lines=Software+Developer;Agentic+AI+Enthusiast;Data+Engineering;Hackathon+Winner;Always+Learning+%26+Building"/>
 
 <br/>
 
@@ -53,7 +53,7 @@ I'm a Computer Science and Engineering undergraduate passionate about building i
 ![JavaScript](https://img.shields.io/badge/JavaScript-F5B8D5?style=for-the-badge&logo=javascript&logoColor=783F60)
 ![SQL](https://img.shields.io/badge/SQL-E8C5F5?style=for-the-badge&logoColor=783F60)
 
-### Web Development
+### Frontend & Backend
 
 ![React](https://img.shields.io/badge/React-F5B8D5?style=for-the-badge&logo=react&logoColor=783F60)
 ![Flask](https://img.shields.io/badge/Flask-E8C5F5?style=for-the-badge&logo=flask&logoColor=783F60)
@@ -67,13 +67,20 @@ I'm a Computer Science and Engineering undergraduate passionate about building i
 ![MongoDB](https://img.shields.io/badge/MongoDB-F5B8D5?style=for-the-badge&logo=mongodb&logoColor=783F60)
 ![Firebase](https://img.shields.io/badge/Firebase-E8C5F5?style=for-the-badge&logo=firebase&logoColor=783F60)
 
-### AI & Data Engineering
+### AI & Machine Learning
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-F5B8D5?style=for-the-badge&logo=opencv&logoColor=783F60)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-E8C5F5?style=for-the-badge&logoColor=783F60)
+![Gemini](https://img.shields.io/badge/Gemini_API-F5B8D5?style=for-the-badge&logo=googlegemini&logoColor=783F60)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-E8C5F5?style=for-the-badge&logoColor=783F60)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-F5B8D5?style=for-the-badge&logoColor=783F60)
+
+### Data Engineering
+
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-F5B8D5?style=for-the-badge&logo=apachespark&logoColor=783F60)
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-E8C5F5?style=for-the-badge&logo=apacheairflow&logoColor=783F60)
-![Gemini](https://img.shields.io/badge/Gemini_API-F5B8D5?style=for-the-badge&logo=googlegemini&logoColor=783F60)
+![ETL](https://img.shields.io/badge/ETL_Pipelines-F5B8D5?style=for-the-badge&logoColor=783F60)
+![Medallion](https://img.shields.io/badge/Medallion_Architecture-E8C5F5?style=for-the-badge&logoColor=783F60)
 
 ### Tools & Platforms
 
@@ -91,19 +98,53 @@ I'm a Computer Science and Engineering undergraduate passionate about building i
 
 ### 01. DEVGUARD AI
 
-An autonomous AI agent that investigates software repositories, identifies bugs and validates generated fixes through automated testing.
+An autonomous AI agent that analyzes software repositories and bug reports, investigates failures and generates evidence-backed bug fixes.
 
-`Python` `Flask` `Gemini API` `React` `Pytest` `Agentic AI`
+**Key Features**
+
+- Autonomous repository investigation.
+- AI-powered bug localization.
+- Gemini-powered reasoning.
+- Sandbox-based code evaluation.
+- Automated fix validation using Pytest.
+
+**Tech Stack**
+
+`Python` `Flask` `Gemini API` `React` `Pytest` `REST APIs` `Agentic AI`
+
+---
 
 ### 02. Data Pipeline Platform
 
 An end-to-end data engineering platform implementing Medallion Architecture with scalable ETL workflows.
 
+**Key Features**
+
+- Bronze, Silver and Gold data processing layers.
+- Automated ETL workflows.
+- Distributed data processing.
+- Containerized development environment.
+- Improved data quality and reliability.
+
+**Tech Stack**
+
 `Apache Airflow` `Apache Spark` `Docker` `React` `Flask`
+
+---
 
 ### 03. Agrivision
 
-An AI-powered crop disease detection platform with real-time image analysis, role-based authentication and crop monitoring.
+An AI-powered crop disease detection platform with real-time leaf image analysis and crop monitoring.
+
+**Key Features**
+
+- AI-powered crop disease identification.
+- Real-time image analysis.
+- Role-based authentication.
+- Crop monitoring dashboard.
+- Farming insights.
+
+**Tech Stack**
 
 `OpenCV` `Groq API` `Firebase Auth` `SQLAlchemy`
 
@@ -124,9 +165,13 @@ An AI-powered crop disease detection platform with real-time image analysis, rol
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=saishabari05&show_icons=true&bg_color=FFF5F8&title_color=B56591&text_color=80536D&icon_color=D48BB3&border_color=F5B8D5&border_radius=15"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saishabari05&theme=rose_pine_dawn"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saishabari05&layout=compact&bg_color=FFF5F8&title_color=B56591&text_color=80536D&border_color=F5B8D5&border_radius=15"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saishabari05&theme=rose_pine_dawn"/>
+
+<br/><br/>
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saishabari05&theme=rose_pine_dawn"/>
 
 <br/><br/>
 
@@ -146,7 +191,19 @@ An AI-powered crop disease detection platform with real-time image analysis, rol
 
 ---
 
+## ✿ Let's Connect
+
 <div align="center">
+
+<a href="https://linkedin.com/in/sai-shabari-a02779287">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-F5B8D5?style=for-the-badge&logo=linkedin&logoColor=783F60"/>
+</a>
+
+<a href="mailto:saishabari05@gmail.com">
+<img src="https://img.shields.io/badge/Send_an_Email-E8C5F5?style=for-the-badge&logo=gmail&logoColor=783F60"/>
+</a>
+
+<br/><br/>
 
 ### ✧ Create. Learn. Evolve. ✧
 
